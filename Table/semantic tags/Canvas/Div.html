@@ -12,10 +12,13 @@
     <script>
         const canvas = document.getElementById("Canvas");
         const ctx = canvas.getContext("2d");
+        
         ctx.fillStyle = "rgb(25, 5, 66)";
         ctx.fillRect(20, 20, 150, 100);
+
         ctx.beginPath();
         ctx.arc(150, 75, 50, 0, 2 * Math.PI *2);
+
         ctx.fillStyle = "rgb(34, 8, 22)";
         ctx.fill();
     </script>
